@@ -1,7 +1,7 @@
 {
-  "version": "6.20.3",
+  "version": "6.20.4",
   "channel": "Beta",
-  "url": "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.3-beta/ATK-Setup-6.20.3-Beta.exe",
-  "sha256": "432ece380f7e0498bdd0e1065b62680e8a1ce0d74294364b1dff37b367134dc9",
-  "notes": "Bổ sung hệ thống cập nhật trực tuyến, gỡ cài đặt ATK, tối ưu quản lý bản vẽ và Layout."
+  "url": "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.4-beta/ATK-Setup-6.20.4-Beta.exe",
+  "sha256": "30ef0ff24b6a7bad9128e1e7be88f9f4e8dc3e4bc133bef129cc6f328e0c5049",
+  "notes": "Cải tiến tạo Layout và Viewport, tự tạo khung theo khổ giấy, bổ sung xóa bản vẽ, xóa nhiều Layout và tích hợp mặc định nguồn cập nhật trực tuyến."
 }
