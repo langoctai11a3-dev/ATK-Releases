@@ -1,0 +1,7 @@
+{
+  "version": "6.20.3",
+  "channel": "Beta",
+  "url": "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.3-beta/ATK-Setup-6.20.3-Beta.exe",
+  "sha256": "432ece380f7e0498bdd0e1065b62680e8a1ce0d74294364b1dff37b367134dc9",
+  "notes": "Bổ sung hệ thống cập nhật trực tuyến, gỡ cài đặt ATK, tối ưu quản lý bản vẽ và Layout."
+}
