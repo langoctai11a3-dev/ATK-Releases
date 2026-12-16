@@ -1,7 +1,7 @@
 {
-    "version":  "6.20.5",
+    "version":  "6.20.7",
     "channel":  "Beta",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.5-beta/ATK-Setup-6.20.5-Beta.exe",
-    "sha256":  "d2d474701d9e57398b9c3e3e75297ae4b32cda89dd24aeee59f15267f342b046",
-    "notes":  "hoan thien he thong phat hanh tu dong ATK"
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.7-beta/ATK-Setup-6.20.7-Beta.exe",
+    "sha256":  "84f8e53e987d9a377906eaab883d578e5663294e36efa3ed3bd575f26a1f3f1a",
+    "notes":  "Sua loi STT, bo sung xem truoc PDF, nhay dup di toi ban ve. Chi cho phep xem truoc khi chon dung mot ban ve."
 }
