@@ -1,7 +1,7 @@
 {
-    "version":  "6.20.9",
+    "version":  "6.20.10",
     "channel":  "Beta",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.9-beta/ATK-Setup-6.20.9-Beta.exe",
-    "sha256":  "5cc7755f2611acf4617487ab0d3f33f20d52c682cd5a84c2fba86a783eb1cd2b",
-    "notes":  "Toi uu giao dien in Model va Layout, menu chuot phai, ghi nho hien thi cot va cap nhat huong dan su dung."
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.10-beta/ATK-Setup-6.20.10-Beta.exe",
+    "sha256":  "0015ee3fd6abbac888cd0926cfe53435af4da0f7aca3fd0427a9c5d961265097",
+    "notes":  "Khac phuc cache kiem tra cap nhat, dong bo phien ban, bo sung nut Luu cau hinh va nhat ky cap nhat."
 }
