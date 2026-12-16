@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.4",
+    "version":  "1.0.5",
     "channel":  "Stable",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0.4/ATK-Setup-v1.0.4.exe",
-    "sha256":  "ff72bd10734dbd03e7020e2ab6a306a7c997ec8d85f6ad27918141006e84e0c8",
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0.5/ATK-Setup-v1.0.5.exe",
+    "sha256":  "e6c0bcc7fe7f99eee1db87ff41b3767a73b18817cc659184bfa4e573573acdcb",
     "notes":  "fix"
 }
