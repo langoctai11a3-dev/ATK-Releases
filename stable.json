@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "channel":  "Stable",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0.1/ATK-Setup-v1.0.1.exe",
-    "sha256":  "2b6c46652e98d3270ed3345e39f7acf66eeee9c1348134e1d63bc4d08e4a0257",
-    "notes":  "Toi uu giao dien, tang do dam font chu, khoa rieng tung thuoc tinh ban ve"
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0.2/ATK-Setup-v1.0.2.exe",
+    "sha256":  "889a0588f61ee0cf6a3d024a4bc23c9ba8bfd59a0a8d957af445d8c6435fa24c",
+    "notes":  "atk"
 }
