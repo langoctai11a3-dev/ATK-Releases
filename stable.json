@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.6",
+    "version":  "1.0.11",
     "channel":  "Stable",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0.6/ATK-Setup-v1.0.6.exe",
-    "sha256":  "c7309dc2a626e2852018d6f64534445f3c8cbfa35f76671c70f57818da95f936",
-    "notes":  "Sua loi build, cai tien ghim ban ve, dong bo Model va thu tu ban ve."
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0.11/ATK-Setup-v1.0.11.exe",
+    "sha256":  "4a5edeafe6f22ed079f6e7906389ed2a0c9800c708f4f18c606dbd6648d08536",
+    "notes":  "fix"
 }
