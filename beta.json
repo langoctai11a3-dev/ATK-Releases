@@ -1,7 +1,7 @@
 {
-    "version":  "6.20.7",
+    "version":  "6.20.9",
     "channel":  "Beta",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.7-beta/ATK-Setup-6.20.7-Beta.exe",
-    "sha256":  "84f8e53e987d9a377906eaab883d578e5663294e36efa3ed3bd575f26a1f3f1a",
-    "notes":  "Sua loi STT, bo sung xem truoc PDF, nhay dup di toi ban ve. Chi cho phep xem truoc khi chon dung mot ban ve."
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.9-beta/ATK-Setup-6.20.9-Beta.exe",
+    "sha256":  "5cc7755f2611acf4617487ab0d3f33f20d52c682cd5a84c2fba86a783eb1cd2b",
+    "notes":  "Toi uu giao dien in Model va Layout, menu chuot phai, ghi nho hien thi cot va cap nhat huong dan su dung."
 }
