@@ -1,7 +1,7 @@
 {
-    "version":  "6.20.10",
+    "version":  "6.20.11",
     "channel":  "Beta",
-    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v6.20.10-beta/ATK-Setup-6.20.10-Beta.exe",
-    "sha256":  "0015ee3fd6abbac888cd0926cfe53435af4da0f7aca3fd0427a9c5d961265097",
-    "notes":  "Khac phuc cache kiem tra cap nhat, dong bo phien ban, bo sung nut Luu cau hinh va nhat ky cap nhat."
+    "url":  "https://github.com/langoctai11a3-dev/ATK-Releases/releases/download/v1.0-migration/ATK-Setup-v1.0-Migration.exe",
+    "sha256":  "46d78526c3e278ffe0122a30db5e3f4ab2ef33ad00b3adb12ed8b18e03aed9b4",
+    "notes":  "ATK v1.0 - Chuyen sang Stable. Dong AutoCAD, cai dat de va giu cau hinh."
 }
